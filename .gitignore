@@ -1,0 +1,21 @@
+# Fichiers sensibles
+config/connexion.php
+config/mail.php
+config/geniuspay.php
+
+# Uploads utilisateurs
+uploads/evenements/
+uploads/contrats/
+
+# Logs
+logs/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~*
+
+# Fichiers SQL
+*.sql
